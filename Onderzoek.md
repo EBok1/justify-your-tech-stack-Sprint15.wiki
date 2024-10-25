@@ -19,7 +19,11 @@ Dit kunnen jonge en oudere mensen zijn. Jonge mensen willen vaak graag snel door
 
 **3. Content Management eXperience** <br>
 Het gaat om alle aspecten van het onderhouden van een website of digitale platform, zoals tekst, afbeeldingen, video's en andere media, zonder dat technische kennis van coderen vereist is. <br>
-- Onderzoek jouw tech-stack op content management experience. De opleiding naast ons (Smart Media Production) gaat over content-beheer. Misschien kan je een van hun studenten interviewen over wat ze prettig vinden. Je kunt zelfs vragen of ze in een door jouw opgezet systeem content toe te voegen en of ze dat prettig vinden.
+- Onderzoek jouw tech-stack op content management experience. De opleiding naast ons (Smart Media Production) gaat over content-beheer. Misschien kan je een van hun studenten interviewen over wat ze prettig vinden. Je kunt zelfs vragen of ze in een door jouw opgezet systeem content toe te voegen en of ze dat prettig vinden.<br> <br>
+Content is makkelijk terug te vinden omdat er gebruik wordt gemaakt van templates, de templates worden gewraped in de naam van het component. <br>
+Icoontjes worden aangeduid met #icon en een header wordt aangesproken met #heading. Die kun je dus gemakkelijk terugvinden. <br> 
+Je kunt tekst los typen in het vue.app bestand zonder een element er omheen te hoeven zetten. 
+
 
 **4. Conclusie** <br>
 Voordelen:
