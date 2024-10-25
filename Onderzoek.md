@@ -5,6 +5,14 @@ Dit kunnen jonge en oudere mensen zijn. Jonge mensen willen vaak graag snel door
 
 - Onderzoek jouw tech-stack op user experience. Bijvoorbeeld door het doen van een snelle WCAG audit met lighthouse of Axe of een device test met een van de devices uit het device lab (de plastic koffers). Houdt je eerdere ervaring bij FDND met betrekking tot UX in het achterhoofd.
 
+Toegankelijkheid en Focusbeheer <br>
+Vue biedt goede ondersteuning voor toegankelijkheid, zoals aangepaste focusbeheer en toetsenbordnavigatie, zodat je de applicatie toegankelijk kunt maken voor gebruikers met verschillende behoeften.
+
+Reactiviteit voor Real-Time Updates.
+
+Overgangen en Animaties <br>
+Overgangen en animaties in Vue maken de interacties vloeiender en aantrekkelijker. Vue biedt een eenvoudige manier om animaties toe te voegen via de <transition> en <transition-group> componenten.
+
 **2. Developer experience (DX)**
 - Onderzoek jouw tech-stack op developer experience. Het beste is een klein project met de tech-stack proberen te realiseren, bijvoorbeeld een oude leertaak.
 - Documenteer je bevindingen in de wiki! Bijvoorbeeld door genoemde punten te beschrijven: functies, betrouwbaarheid, gemak en helderheid.
